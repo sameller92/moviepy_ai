@@ -1,0 +1,37 @@
+{
+  "video_screenplay_template": {
+    "title": "[Video Title Here]",
+    "description": "[SEO Description of the Video Content]",
+    "scenes": [
+      {
+        "heading": "[Title for Scene 1]",
+        "summary": "[Scene 1 Summary]",
+        "scene-location": "[Location of the Scene]",
+        "scene-description": "[Description of the Scene]",
+        "shots": [
+          {
+            "shot_type": "{{Type of shot not abbreviated}}",
+            "shot_visuals": "{{Description of visuals in this shot}}",
+            "camera_direction": "{{Direction of this shot}}",
+            "character": "{{Character(s) in this shot}}",
+            "dialogue": "{{Any character dialogue or narration spoken during this time}}",
+            "emotion": "{{Emotion of narration or character}}"
+          }
+        ]
+      }
+    ],
+    "call_to_action": {
+      "like_and_subscribe": "[Call to Action Related to Liking and Subscribing]",
+      "social_media": "[Call to Action for Social Media Following]",
+      "additional_links": "[Call to Action for Patreon in description]"
+    },
+    "metadata": {
+      "tags": [
+        "[Keyword Tag 1]",
+        "[Keyword Tag 2]",
+        "[...]",
+        "[Keyword Tag N]"
+      ]
+    }
+  }
+}

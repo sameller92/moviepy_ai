@@ -1,0 +1,14 @@
+{
+    "shots": {
+        "shotslist": [
+            {
+                "shot_type": "{{Type of shot not abbreviated}}",
+                "shot_visuals": "{{Description of visuals in this shot}}",
+                "camera_direction": "{{Direction of this shot}}",
+                "character": "{{Character(s) in this shot}}",
+                "dialogue": "{{Any character dialogue or narration spoken during this time}}",
+                "emotion": "{{Emotion of narration or character}}"
+            }
+        ]
+    }
+}
